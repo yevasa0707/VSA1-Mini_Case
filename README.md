@@ -88,8 +88,6 @@ Benchmark zamanı:
 
 üzərində əlavə etmə və xidmət göstərmə əməliyyatlarının icra müddəti ölçülür.
 
-Nəticələr `results/` qovluğunda saxlanılır.
-
 
 ## Nəticə
 
